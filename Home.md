@@ -1,0 +1,1 @@
+Visit official wiki at https://github.com/GameServerManagers/LinuxGSM/wiki
